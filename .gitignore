@@ -11,3 +11,5 @@
 *.res
 .idea
 */backup/
+
+.zcode/
